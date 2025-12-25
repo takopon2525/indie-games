@@ -1,6 +1,12 @@
 # Indie Games Collection
 
 30本のブラウザゲームを作成するプロジェクト。
+**3つのClaude Code AIで並行開発中。**
+
+## Multi-Agent Setup
+- See `AGENTS.md` for collaboration rules
+- See `PROGRESS.md` for current status
+- See `.claude/AGENT-X.md` for your specific instructions
 
 ## Tech Stack
 - Pure JavaScript (ES6+)
